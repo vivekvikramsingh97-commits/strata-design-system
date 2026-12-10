@@ -1,0 +1,128 @@
+.strata-button {
+  --_ring: 0 0 0 3px var(--strata-shadow-focus-ring);
+  box-sizing: border-box;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--strata-spacing-2);
+  margin: 0;
+  border: 0;
+  border-radius: var(--strata-radius-md);
+  background: transparent;
+  color: var(--strata-text-default);
+  font-family: var(--strata-font-family-heading);
+  font-weight: var(--strata-font-weight-medium);
+  text-decoration: none;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: background-color 120ms ease, box-shadow 120ms ease;
+}
+
+/* Sizes */
+.strata-button--sm {
+  height: 32px;
+  padding: 0 var(--strata-spacing-3);
+  font-size: var(--strata-font-size-100);
+  line-height: var(--strata-line-height-100);
+}
+.strata-button--md {
+  height: 36px;
+  padding: 0 var(--strata-spacing-3-5);
+  font-size: var(--strata-font-size-300);
+  line-height: var(--strata-line-height-300);
+}
+.strata-button--lg {
+  height: 40px;
+  padding: 0 var(--strata-spacing-4);
+  font-size: var(--strata-font-size-300);
+  line-height: var(--strata-line-height-300);
+}
+
+/* Variants */
+.strata-button--primary {
+  background-color: var(--strata-bg-inverse);
+  color: var(--strata-text-inverse);
+}
+.strata-button--secondary {
+  border: 1px solid var(--strata-border-strong);
+  background-color: var(--strata-bg-default);
+}
+.strata-button--soft {
+  background-color: var(--strata-bg-muted);
+}
+.strata-button--ai {
+  background-image: linear-gradient(90deg, var(--strata-gradient-ai-start), var(--strata-gradient-ai-end));
+  color: var(--strata-text-on-color);
+}
+.strata-button--destructive {
+  background-color: var(--strata-bg-danger);
+  color: var(--strata-text-on-color);
+}
+.strata-button--link {
+  padding: 0;
+  color: var(--strata-text-brand);
+}
+
+/* Hover (not while disabled or loading) */
+.strata-button--primary:hover:not(:disabled, [aria-busy='true']) {
+  background-color: var(--strata-bg-inverse-hover);
+}
+.strata-button--secondary:hover:not(:disabled, [aria-busy='true']),
+.strata-button--ghost:hover:not(:disabled, [aria-busy='true']) {
+  background-color: var(--strata-bg-muted);
+}
+.strata-button--soft:hover:not(:disabled, [aria-busy='true']) {
+  background-color: var(--strata-bg-muted-hover);
+}
+.strata-button--ai:hover:not(:disabled, [aria-busy='true']) {
+  background-image:
+    linear-gradient(var(--strata-bg-hover-overlay), var(--strata-bg-hover-overlay)),
+    linear-gradient(90deg, var(--strata-gradient-ai-start), var(--strata-gradient-ai-end));
+}
+.strata-button--destructive:hover:not(:disabled, [aria-busy='true']) {
+  background-color: var(--strata-bg-danger-hover);
+}
+
+/* Focus: the 1px line is an inset shadow, so the button never changes size */
+.strata-button:focus-visible {
+  outline: 2px solid transparent; /* shows in Windows high-contrast mode */
+  box-shadow: inset 0 0 0 1px var(--strata-border-focus), var(--_ring);
+}
+.strata-button--secondary:focus-visible {
+  border-color: var(--strata-border-focus);
+  box-shadow: var(--_ring);
+}
+.strata-button--destructive:focus-visible,
+.strata-button--link:focus-visible {
+  box-shadow: var(--_ring);
+}
+
+/* Disabled and loading */
+.strata-button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+.strata-button[aria-busy='true'] {
+  cursor: progress;
+}
+
+.strata-button__icon {
+  display: inline-flex;
+  flex: none;
+  width: 16px;
+  height: 16px;
+}
+.strata-button__icon > svg {
+  width: 100%;
+  height: 100%;
+}
+.strata-button__spinner {
+  animation: strata-spin 800ms linear infinite;
+}
+@keyframes strata-spin {
+  to { transform: rotate(360deg); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .strata-button { transition: none; }
+  .strata-button__spinner { animation-duration: 3s; }
+}

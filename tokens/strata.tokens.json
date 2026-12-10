@@ -1,0 +1,438 @@
+{
+  "primitives": {
+    "white": "#ffffff",
+    "slate/300": "#cbd5e1",
+    "slate/400": "#94a3b8",
+    "brand/50": "#f0efff",
+    "brand/100": "#e2e0ff",
+    "brand/200": "#c4c0ff",
+    "brand/300": "#a7a1ff",
+    "brand/400": "#857dff",
+    "brand/500": "#7a73ff",
+    "brand/600": "#635bff",
+    "brand/700": "#5148e5",
+    "brand/800": "#4038bf",
+    "brand/900": "#332e96",
+    "brand/925": "#262442",
+    "brand/950": "#1e1b5c",
+    "lilac/50": "#fbfbfd",
+    "lilac/100": "#f1f0f8",
+    "lilac/200": "#e6e4f2",
+    "lilac/300": "#d6d3e8",
+    "lilac/700": "#34323f",
+    "lilac/850": "#1c1b24",
+    "lilac/950": "#0b0a10",
+    "neutral/50": "#fafafa",
+    "neutral/100": "#f5f5f5",
+    "neutral/200": "#eaeaea",
+    "neutral/300": "#d4d4d4",
+    "neutral/350": "#a3a3a3",
+    "neutral/400": "#8f8f8f",
+    "neutral/500": "#6b6b6b",
+    "neutral/600": "#404040",
+    "neutral/700": "#333333",
+    "neutral/800": "#262626",
+    "neutral/850": "#1c1c1c",
+    "neutral/900": "#171717",
+    "neutral/925": "#111111",
+    "neutral/950": "#0a0a0a",
+    "violet/50": "#f5f3ff",
+    "violet/100": "#ede9fe",
+    "violet/200": "#ddd6fe",
+    "violet/300": "#c4b5fd",
+    "violet/400": "#a78bfa",
+    "violet/600": "#7c3aed",
+    "violet/700": "#6d28d9",
+    "violet/950": "#2e1065",
+    "indigo/600": "#4f46e5",
+    "red/50": "#fef2f2",
+    "red/100": "#fee2e2",
+    "red/200": "#fecaca",
+    "red/400": "#f87171",
+    "red/500": "#ef4444",
+    "red/600": "#dc2626",
+    "red/700": "#b91c1c",
+    "red/900": "#7f1d1d",
+    "red/950": "#450a0a",
+    "amber/50": "#fffbeb",
+    "amber/100": "#fef3c7",
+    "amber/200": "#fde68a",
+    "amber/400": "#fbbf24",
+    "amber/500": "#f59e0b",
+    "amber/700": "#b45309",
+    "amber/900": "#78350f",
+    "amber/950": "#451a03",
+    "sea/50": "#eefaf5",
+    "sea/100": "#d5f2e7",
+    "sea/200": "#aee5d2",
+    "sea/400": "#3dd6a8",
+    "sea/600": "#0e9f7e",
+    "sea/700": "#0a7d63",
+    "sea/800": "#08644f",
+    "sea/900": "#0a4a3b",
+    "sea/950": "#05261e",
+    "sky/50": "#f0f9ff",
+    "sky/200": "#bae6fd",
+    "sky/400": "#38bdf8",
+    "sky/700": "#0369a1",
+    "sky/900": "#0c4a6e",
+    "sky/950": "#082f49"
+  },
+  "color": {
+    "bg/default": {
+      "light": "white",
+      "dark": "neutral/900"
+    },
+    "bg/subtle": {
+      "light": "lilac/50",
+      "dark": "lilac/950"
+    },
+    "bg/muted": {
+      "light": "lilac/100",
+      "dark": "lilac/850"
+    },
+    "bg/muted-hover": {
+      "light": "lilac/200",
+      "dark": "lilac/700"
+    },
+    "bg/inverse": {
+      "light": "neutral/950",
+      "dark": "neutral/50"
+    },
+    "bg/inverse-hover": {
+      "light": "neutral/800",
+      "dark": "neutral/300"
+    },
+    "bg/brand": {
+      "light": "brand/600",
+      "dark": "brand/600"
+    },
+    "bg/brand-hover": {
+      "light": "brand/700",
+      "dark": "brand/700"
+    },
+    "bg/brand-subtle": {
+      "light": "brand/50",
+      "dark": "brand/925"
+    },
+    "bg/danger": {
+      "light": "red/600",
+      "dark": "red/600"
+    },
+    "bg/danger-hover": {
+      "light": "red/700",
+      "dark": "red/700"
+    },
+    "bg/danger-subtle": {
+      "light": "red/50",
+      "dark": "red/950"
+    },
+    "bg/success": {
+      "light": "sea/700",
+      "dark": "sea/700"
+    },
+    "bg/success-subtle": {
+      "light": "sea/50",
+      "dark": "sea/950"
+    },
+    "bg/warning": {
+      "light": "amber/700",
+      "dark": "amber/700"
+    },
+    "bg/warning-subtle": {
+      "light": "amber/50",
+      "dark": "amber/950"
+    },
+    "bg/info": {
+      "light": "sky/700",
+      "dark": "sky/700"
+    },
+    "bg/info-subtle": {
+      "light": "sky/50",
+      "dark": "sky/950"
+    },
+    "bg/ai": {
+      "light": "violet/600",
+      "dark": "violet/600"
+    },
+    "bg/ai-subtle": {
+      "light": "violet/50",
+      "dark": "violet/950"
+    },
+    "bg/overlay": {
+      "light": "neutral/950",
+      "dark": "neutral/950"
+    },
+    "bg/hover-overlay": {
+      "light": "rgb(0 0 0 / 0.15)",
+      "dark": "rgb(0 0 0 / 0.15)"
+    },
+    "text/default": {
+      "light": "neutral/950",
+      "dark": "neutral/50"
+    },
+    "text/secondary": {
+      "light": "neutral/600",
+      "dark": "neutral/350"
+    },
+    "text/muted": {
+      "light": "neutral/500",
+      "dark": "neutral/400"
+    },
+    "text/inverse": {
+      "light": "white",
+      "dark": "neutral/950"
+    },
+    "text/on-color": {
+      "light": "white",
+      "dark": "white"
+    },
+    "text/brand": {
+      "light": "brand/700",
+      "dark": "brand/300"
+    },
+    "text/danger": {
+      "light": "red/700",
+      "dark": "red/400"
+    },
+    "text/success": {
+      "light": "sea/700",
+      "dark": "sea/400"
+    },
+    "text/warning": {
+      "light": "amber/700",
+      "dark": "amber/400"
+    },
+    "text/info": {
+      "light": "sky/700",
+      "dark": "sky/400"
+    },
+    "text/ai": {
+      "light": "violet/600",
+      "dark": "violet/400"
+    },
+    "border/default": {
+      "light": "neutral/200",
+      "dark": "neutral/800"
+    },
+    "border/strong": {
+      "light": "neutral/400",
+      "dark": "neutral/500"
+    },
+    "border/focus": {
+      "light": "brand/600",
+      "dark": "brand/400"
+    },
+    "border/brand": {
+      "light": "brand/200",
+      "dark": "brand/800"
+    },
+    "border/selected": {
+      "light": "brand/500",
+      "dark": "brand/400"
+    },
+    "border/danger": {
+      "light": "red/200",
+      "dark": "red/900"
+    },
+    "border/success": {
+      "light": "sea/200",
+      "dark": "sea/900"
+    },
+    "border/warning": {
+      "light": "amber/200",
+      "dark": "amber/900"
+    },
+    "border/info": {
+      "light": "sky/200",
+      "dark": "sky/900"
+    },
+    "gradient/ai-start": {
+      "light": "violet/600",
+      "dark": "violet/600"
+    },
+    "gradient/ai-end": {
+      "light": "indigo/600",
+      "dark": "indigo/600"
+    },
+    "shadow/focus-ring": {
+      "light": "rgb(99 91 255 / 0.35)",
+      "dark": "rgb(99 91 255 / 0.35)"
+    },
+    "shadow/danger-ring": {
+      "light": "rgb(220 38 38 / 0.2)",
+      "dark": "rgb(220 38 38 / 0.2)"
+    }
+  },
+  "spacing": {
+    "0": 0,
+    "0-5": 2,
+    "0-75": 3,
+    "1": 4,
+    "1-25": 5,
+    "1-5": 6,
+    "1-75": 7,
+    "2": 8,
+    "2-5": 10,
+    "3": 12,
+    "3-5": 14,
+    "4": 16,
+    "4-5": 18,
+    "5": 20,
+    "6": 24,
+    "8": 32,
+    "10": 40,
+    "12": 48,
+    "14": 56,
+    "16": 64
+  },
+  "radius": {
+    "none": 0,
+    "sm": 4,
+    "md": 6,
+    "lg": 8,
+    "xl": 12,
+    "full": 9999
+  },
+  "fontFamily": {
+    "heading": "'Inter Variable', Inter, system-ui, sans-serif",
+    "body": "'Source Sans 3 Variable', 'Source Sans 3', system-ui, sans-serif"
+  },
+  "fontWeight": {
+    "regular": 400,
+    "medium": 500,
+    "semibold": 600
+  },
+  "fontSize": {
+    "50": 10,
+    "100": 12,
+    "200": 13,
+    "300": 14,
+    "400": 15,
+    "500": 16,
+    "700": 24,
+    "800": 28
+  },
+  "lineHeight": {
+    "100": 16,
+    "200": 18,
+    "300": 20,
+    "400": 22,
+    "500": 24,
+    "700": 32,
+    "800": 36
+  },
+  "elevation": {
+    "xs": "0 1px 2px 0 rgb(15 23 42 / 0.05)",
+    "sm": "0 1px 3px 0 rgb(15 23 42 / 0.1), 0 1px 2px -1px rgb(15 23 42 / 0.1)",
+    "md": "0 4px 6px -1px rgb(15 23 42 / 0.1), 0 2px 4px -2px rgb(15 23 42 / 0.1)",
+    "lg": "0 10px 15px -3px rgb(15 23 42 / 0.1), 0 4px 6px -4px rgb(15 23 42 / 0.1)",
+    "xl": "0 20px 25px -5px rgb(15 23 42 / 0.12), 0 8px 10px -6px rgb(15 23 42 / 0.1)"
+  },
+  "textStyles": [
+    [
+      "Display/Semibold",
+      "heading",
+      "semibold",
+      "800",
+      "800",
+      -1.46
+    ],
+    [
+      "Heading lg/Semibold",
+      "heading",
+      "semibold",
+      "700",
+      "700",
+      -1.32
+    ],
+    [
+      "Heading sm/Semibold",
+      "heading",
+      "semibold",
+      "500",
+      "500",
+      -0.42
+    ],
+    [
+      "Text md/Regular",
+      "body",
+      "regular",
+      "400",
+      "400",
+      0
+    ],
+    [
+      "Text md/Semibold",
+      "body",
+      "semibold",
+      "400",
+      "400",
+      0
+    ],
+    [
+      "Text sm/Regular",
+      "body",
+      "regular",
+      "200",
+      "200",
+      0
+    ],
+    [
+      "Text sm/Semibold",
+      "body",
+      "semibold",
+      "200",
+      "200",
+      0
+    ],
+    [
+      "Label md/Medium",
+      "heading",
+      "medium",
+      "300",
+      "300",
+      0
+    ],
+    [
+      "Label sm/Medium",
+      "heading",
+      "medium",
+      "100",
+      "100",
+      0
+    ],
+    [
+      "Label sm/Semibold",
+      "heading",
+      "semibold",
+      "100",
+      "100",
+      0
+    ],
+    [
+      "Label xs/Medium",
+      "heading",
+      "medium",
+      "50",
+      "100",
+      0
+    ],
+    [
+      "Number sm/Medium",
+      "heading",
+      "medium",
+      "200",
+      "200",
+      0
+    ],
+    [
+      "Number sm/Semibold",
+      "heading",
+      "semibold",
+      "200",
+      "200",
+      0
+    ]
+  ]
+}

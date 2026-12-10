@@ -1,0 +1,51 @@
+.strata-input {
+  box-sizing: border-box;
+  width: 100%;
+  margin: 0;
+  padding: 0 var(--strata-spacing-3);
+  border: 1px solid var(--strata-border-strong);
+  border-radius: var(--strata-radius-md);
+  background-color: var(--strata-bg-default);
+  color: var(--strata-text-default);
+  font-family: var(--strata-font-family-body);
+  font-weight: var(--strata-font-weight-regular);
+  transition: border-color 120ms ease, box-shadow 120ms ease;
+}
+.strata-input::placeholder {
+  color: var(--strata-text-muted);
+  opacity: 1;
+}
+.strata-input--sm {
+  height: 32px;
+  font-size: var(--strata-font-size-200);
+  line-height: var(--strata-line-height-200);
+}
+.strata-input--md {
+  height: 36px;
+  font-size: var(--strata-font-size-400);
+  line-height: var(--strata-line-height-400);
+}
+.strata-input:read-only,
+.strata-input:disabled {
+  background-color: var(--strata-bg-muted);
+}
+.strata-input:focus-visible {
+  outline: 2px solid transparent; /* shows in Windows high-contrast mode */
+  border-color: var(--strata-border-focus);
+  box-shadow: 0 0 0 3px var(--strata-shadow-focus-ring);
+}
+.strata-input[aria-invalid='true'] {
+  border-color: var(--strata-bg-danger);
+  box-shadow: 0 0 0 3px var(--strata-shadow-danger-ring);
+}
+/* An invalid field still needs a visible difference when focused */
+.strata-input[aria-invalid='true']:focus-visible {
+  box-shadow: 0 0 0 3px var(--strata-shadow-focus-ring);
+}
+.strata-input:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+@media (prefers-reduced-motion: reduce) {
+  .strata-input { transition: none; }
+}

@@ -1,0 +1,71 @@
+.strata-badge {
+  --_bg: var(--strata-bg-muted);
+  --_border: var(--strata-border-default);
+  --_text: var(--strata-text-default);
+  --_dot: var(--strata-text-secondary);
+  --_solid: var(--strata-text-default);
+  --_on-solid: var(--strata-text-on-color);
+  box-sizing: border-box;
+  display: inline-flex;
+  align-items: center;
+  gap: var(--strata-spacing-1-5);
+  height: 22px;
+  padding: 0 var(--strata-spacing-2);
+  border-radius: var(--strata-radius-full);
+  font-family: var(--strata-font-family-heading);
+  font-size: var(--strata-font-size-100);
+  font-weight: var(--strata-font-weight-medium);
+  line-height: var(--strata-line-height-100);
+  white-space: nowrap;
+}
+
+/* Tones */
+.strata-badge--neutral { --_on-solid: var(--strata-bg-default); }
+.strata-badge--primary {
+  --_bg: var(--strata-bg-brand-subtle); --_border: var(--strata-border-brand);
+  --_text: var(--strata-text-brand); --_dot: var(--strata-bg-brand); --_solid: var(--strata-bg-brand);
+}
+.strata-badge--success {
+  --_bg: var(--strata-bg-success-subtle); --_border: var(--strata-border-success);
+  --_text: var(--strata-text-success); --_dot: var(--strata-text-success); --_solid: var(--strata-bg-success);
+}
+.strata-badge--warning {
+  --_bg: var(--strata-bg-warning-subtle); --_border: var(--strata-border-warning);
+  --_text: var(--strata-text-warning); --_dot: var(--strata-text-warning); --_solid: var(--strata-bg-warning);
+}
+.strata-badge--error {
+  --_bg: var(--strata-bg-danger-subtle); --_border: var(--strata-border-danger);
+  --_text: var(--strata-text-danger); --_dot: var(--strata-text-danger); --_solid: var(--strata-bg-danger);
+}
+.strata-badge--info {
+  --_bg: var(--strata-bg-info-subtle); --_border: var(--strata-border-info);
+  --_text: var(--strata-text-info); --_dot: var(--strata-text-info); --_solid: var(--strata-bg-info);
+}
+.strata-badge--ai {
+  --_bg: var(--strata-bg-ai-subtle); --_border: var(--strata-border-brand);
+  --_text: var(--strata-text-ai); --_dot: var(--strata-text-ai); --_solid: var(--strata-bg-ai);
+}
+
+/* Styles */
+.strata-badge--subtle {
+  border: 1px solid var(--_border);
+  background: var(--_bg);
+  color: var(--_text);
+}
+.strata-badge--solid {
+  --_dot: var(--_on-solid);
+  background: var(--_solid);
+  color: var(--_on-solid);
+}
+.strata-badge--outline {
+  border: 1px solid var(--strata-border-default);
+  color: var(--strata-text-default);
+}
+
+.strata-badge__dot {
+  flex: none;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--_dot);
+}
